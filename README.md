@@ -34,6 +34,3 @@ Using **Machine Learning techniques**, the application adapts recommendations to
 - **Streamlit**
 
 ---
-
-
-⭐ If you like this project, consider **starring the repository**.
